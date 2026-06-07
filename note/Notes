@@ -1,0 +1,17 @@
+Grid coordinates
+
+Coordinates are applied to the hexagonal grid using a three coordinates system following the three diagonal axis. Each pawn's displacement changes two of those. See the image "cadrillage.png". 
+
+To understand more easily, you can imagine a 3D structure of cubes placed like a diagonal staircase, watch it in isometric view, we can then use the usual x, y and z axis to refer to any cube in the structure. The last step is to flatten the structure to form the hexagons and we get our coordinates method.
+
+
+Map limits
+
+There are two map forms : hexagonal and rectanglular.
+The limits of both these maps are calculated in a specific way :
+For hexagonal maps, the diameter of the map is used. To know if a tile is in the map, you only have to add the absolute value of each of its coordinates. If the result is equal or lower than the diameter, the tile is part of the map.
+For rectangular maps, more complex calculus is needed. To know if a tile is in the map, you have to compare the first coordinate of the tile times two with the selected height and compare the addition of the absolute values of the last two coordinates of the tile and if both these resuls are under or equal to the selection, the tile is part of the map.
+
+
+Players are able to choose which ennemy to attack, to activate or deactivate buildings or make or make building groups.
+The missile thrower is a building that allows players to launch a costly missile on a specific building to immediately destroy it. A missile should cost more than barracks but less than the cost of barracks when the ennemy already has a lot.
