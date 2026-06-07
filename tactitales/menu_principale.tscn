@@ -1,0 +1,82 @@
+[gd_scene format=3 uid="uid://dvmgvhp1q15kk"]
+
+[ext_resource type="Script" uid="uid://b102fq22fg2or" path="res://menu_principale.gd" id="1_qkmkp"]
+
+[sub_resource type="Gradient" id="Gradient_v2bf2"]
+offsets = PackedFloat32Array(1)
+colors = PackedColorArray(0.24705882, 0.7529412, 1, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_qkmkp"]
+gradient = SubResource("Gradient_v2bf2")
+
+[sub_resource type="LabelSettings" id="LabelSettings_xqmsj"]
+font_size = 30
+font_color = Color(0, 0, 0, 1)
+
+[node name="Menu principale" type="Control" unique_id=1081160848]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_qkmkp")
+
+[node name="Background" type="TextureRect" parent="." unique_id=615653924]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("GradientTexture1D_qkmkp")
+
+[node name="Title" type="Label" parent="." unique_id=1036888648]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -68.5
+offset_top = 65.0
+offset_right = 68.5
+offset_bottom = 114.0
+grow_horizontal = 2
+text = "Tactitale"
+label_settings = SubResource("LabelSettings_xqmsj")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Exit Game" type="Button" parent="." unique_id=1341901498]
+layout_mode = 0
+offset_left = 546.0
+offset_top = 376.0
+offset_right = 625.0
+offset_bottom = 407.0
+text = "Exit"
+
+[node name="Map building" type="Button" parent="." unique_id=296019603]
+layout_mode = 0
+offset_left = 283.0
+offset_top = 322.0
+offset_right = 392.0
+offset_bottom = 353.0
+text = "Map building"
+
+[node name="Cosmetic" type="Button" parent="." unique_id=1466343930]
+layout_mode = 0
+offset_left = 500.0
+offset_top = 312.0
+offset_right = 579.0
+offset_bottom = 343.0
+text = "Cosmetic
+"
+
+[node name="Parametters" type="Button" parent="." unique_id=1097324559]
+layout_mode = 0
+offset_left = 259.0
+offset_top = 266.0
+offset_right = 358.0
+offset_bottom = 297.0
+text = "Parameters"
+
+[connection signal="pressed" from="Exit Game" to="." method="_on_exit_game_pressed"]
